@@ -1,9 +1,9 @@
-Formula, Cola, Dollar Draft
+    Formula, Cola, Dollar Draft
 
-E                        B 
-There was a time when I didn't talk
-C#m                     A 
-I'd look away, or I'd shrug it off
+    E                        B 
+    There was a time when I didn't talk
+    C#m                     A 
+    I'd look away, or I'd shrug it off
 G#m              A 
 Turn it out or turn it off
                    B
